@@ -1,0 +1,840 @@
+/* ===== COLORES Y FUENTES (cámbialos aquí y se actualizan en toda la página) ===== */
+:root {
+  --color-fondo-pagina: #F3EFFF;
+  --color-texto: #2A2142;
+  --color-menta: #BFEAD6;
+  --color-durazno: #FFD2B8;
+  --color-lila: #D9CCFF;
+  --color-rosa: #FFC8DC;
+  --color-amarillo: #FFEFA8;
+  --color-rosado-suave: #F2D4D6;
+  --color-morado: #6B47D6;
+  --fuente-titulos: 'Bricolage Grotesque', system-ui, sans-serif;
+  --fuente-manuscrita: 'Caveat', cursive;
+  --fuente-texto: 'Lora', Georgia, serif;
+}
+
+/* ===== BASE ===== */
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  background: var(--color-fondo-pagina);
+  color: var(--color-texto);
+  font-family: var(--fuente-texto);
+  overflow-x: hidden
+}
+
+a {
+  color: inherit;
+  text-decoration: none
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-morado);
+  outline-offset: 3px
+}
+
+/* Clases de color reutilizables */
+.fondo-menta {
+  background: var(--color-menta)
+}
+
+.fondo-durazno {
+  background: var(--color-durazno)
+}
+
+.fondo-lila {
+  background: var(--color-lila)
+}
+
+.fondo-rosa {
+  background: var(--color-rosa)
+}
+
+.fondo-amarillo {
+  background: var(--color-amarillo)
+}
+
+.fondo-rosado-suave {
+  background: var(--color-rosado-suave)
+}
+
+.fondo-blanco {
+  background: #fff
+}
+
+.color-morado {
+  color: var(--color-morado)
+}
+
+/* Tipografías */
+.titulo-grande {
+  font-family: var(--fuente-titulos);
+  font-weight: 800;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+  font-size: clamp(2.4rem, 6vw, 4.6rem)
+}
+
+.texto-manuscrito {
+  font-family: var(--fuente-manuscrita);
+  font-weight: 700
+}
+
+.subtitulo-seccion {
+  font-size: 1.6rem;
+  margin: .4rem 0 1.2rem
+}
+
+.texto-resaltado {
+  display: inline-block;
+  background: var(--color-durazno);
+  padding: .05em .3em;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  transform: rotate(-1.5deg);
+  cursor: pointer;
+  transition: transform .2s
+}
+
+button.texto-resaltado:hover {
+  transform: rotate(1deg) scale(1.05)
+}
+
+/* Barra de progreso del scroll */
+#barra-progreso {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 0;
+  background: var(--color-morado);
+  z-index: 2000
+}
+
+/* ===== SECCIONES ===== */
+.seccion {
+  min-height: 100vh;
+  padding: 5rem 1rem 5rem 6.5rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center
+}
+
+.seccion-herramientas {
+  background: var(--color-menta)
+}
+
+.seccion-contacto {
+  background: var(--color-durazno)
+}
+
+/* ===== MENÚ LATERAL ===== */
+#barra-lateral {
+  position: fixed;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1500;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 40px;
+  padding: .9rem .5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+  align-items: center
+}
+
+.logo-dev {
+  font: 800 .72rem var(--fuente-titulos);
+  background: var(--color-texto);
+  color: #fff;
+  padding: .25rem .45rem
+}
+
+.enlace-menu {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid #000;
+  transition: transform .2s
+}
+
+.enlace-menu svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: #000;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round
+}
+
+.enlace-menu:hover {
+  transform: scale(1.18) rotate(-8deg)
+}
+
+.enlace-menu.seccion-actual {
+  background: var(--color-texto)
+}
+
+.enlace-menu.seccion-actual svg {
+  stroke: #fff
+}
+
+/* ===== BOTONES ===== */
+.boton-pastilla {
+  display: inline-block;
+  padding: .6rem 1.5rem;
+  border: 1.5px solid #000;
+  border-radius: 30px;
+  font-weight: 600;
+  color: var(--color-texto);
+  cursor: pointer;
+  transition: box-shadow .2s
+}
+
+.boton-pastilla:hover {
+  box-shadow: 4px 4px 0 var(--color-texto);
+  color: var(--color-texto)
+}
+
+/* ===== INICIO ===== */
+.frase-inicio {
+  font-size: 1.9rem;
+  min-height: 2.4rem
+}
+
+#frase-escribiendose::after {
+  content: '|';
+  animation: parpadeo 1s steps(1) infinite
+}
+
+@keyframes parpadeo {
+  50% {
+    opacity: 0
+  }
+}
+
+.zona-ilustracion {
+  position: relative;
+  height: 480px;
+  max-width: 440px;
+  margin: auto
+}
+
+.mancha-lila {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: var(--color-lila);
+  stroke: #000;
+  stroke-width: 1.5
+}
+
+.polaroid-inicio {
+  position: absolute;
+  margin: 0;
+  background: #eee;
+  border: 1.5px solid #000;
+  border-radius: 12px;
+  padding: 12px 12px 6px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none
+}
+
+.polaroid-inicio.siendo-arrastrada {
+  cursor: grabbing;
+  z-index: 20;
+  box-shadow: 10px 14px 0 rgba(42, 33, 66, .25)
+}
+
+.polaroid-inicio figcaption {
+  font-size: 1.3rem;
+  text-align: center
+}
+
+.polaroid-izquierda {
+  top: 60px;
+  left: 12px;
+  width: 190px;
+  transform: rotate(-4deg)
+}
+
+.polaroid-derecha {
+  top: 230px;
+  right: 0;
+  width: 160px;
+  transform: rotate(6deg)
+}
+
+.estrella-inicio {
+  position: absolute;
+  top: 60px;
+  right: -10px;
+  width: 62px;
+  fill: var(--color-durazno);
+  stroke: #000;
+  stroke-width: 1.2;
+  cursor: pointer;
+  animation: girar 14s linear infinite
+}
+
+.estrella-inicio:hover {
+  animation-duration: 1.5s
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg)
+  }
+}
+
+.pista-arrastrar {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.4rem;
+  color: var(--color-morado);
+  margin: 0;
+  white-space: nowrap
+}
+
+/* Foto de relleno (cámbiala por <img> cuando tengas tus fotos) */
+.foto {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1.5px solid #000;
+  border-radius: 14px;
+  font-size: 3rem;
+  overflow: hidden
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover
+}
+
+.foto-grande {
+  font-size: 4.5rem
+}
+
+/* ===== CINTAS ROSADAS (texto que se desplaza) ===== */
+.cinta-rosa {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--color-rosa);
+  overflow: hidden;
+  padding: .8rem 0;
+  font-family: var(--fuente-titulos);
+  font-weight: 800
+}
+
+.cinta-contenido {
+  display: flex;
+  width: max-content;
+  animation: desplazar-cinta 28s linear infinite
+}
+
+.cinta-rosa:hover .cinta-contenido {
+  animation-play-state: paused
+}
+
+.cinta-contenido span {
+  white-space: nowrap;
+  padding-right: 1.4rem
+}
+
+.cinta-contenido span::after {
+  content: '❀';
+  margin-left: 1.4rem;
+  font-size: 1.6rem
+}
+
+@keyframes desplazar-cinta {
+  to {
+    transform: translateX(-50%)
+  }
+}
+
+/* ===== SOBRE MÍ ===== */
+.tarjeta-perfil {
+  background: var(--color-lila);
+  border: 1.5px solid #000;
+  border-radius: 10px;
+  padding: 1rem
+}
+
+.nombre-perfil {
+  font: 800 1.8rem var(--fuente-titulos);
+  margin: .9rem 0 .5rem
+}
+
+.etiqueta-edad {
+  display: inline-block;
+  background: #fff;
+  border: 1.5px solid #000;
+  border-radius: 20px;
+  padding: .2rem 1rem;
+  transition: transform .2s
+}
+
+.etiqueta-edad:hover {
+  transform: rotate(-4deg) scale(1.08)
+}
+
+.polaroid-sobre-mi {
+  perspective: 900px;
+  transform: rotate(var(--inclinacion));
+  transition: transform .3s
+}
+
+.polaroid-sobre-mi:hover {
+  transform: rotate(0) translateY(-8px) scale(1.04)
+}
+
+.polaroid-giratoria {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: .85;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform .6s
+}
+
+.polaroid-sobre-mi.volteada .polaroid-giratoria {
+  transform: rotateY(180deg)
+}
+
+.cara {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  background: #eee;
+  border: 1.5px solid #000;
+  border-radius: 10px;
+  padding: 14px 14px 8px;
+  display: flex;
+  flex-direction: column
+}
+
+.cara .foto {
+  flex: 1;
+  aspect-ratio: auto
+}
+
+.nombre-polaroid {
+  font: 700 1.35rem var(--fuente-manuscrita);
+  text-align: center;
+  margin-top: .3rem
+}
+
+.cara-frente::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: 25%;
+  width: 50%;
+  height: 22px;
+  background: var(--color-rosa)
+}
+
+.cara-reverso {
+  transform: rotateY(180deg);
+  background: var(--color-amarillo);
+  justify-content: center;
+  text-align: center;
+  line-height: 1.4
+}
+
+.cara-reverso b {
+  display: block;
+  font: 800 1.3rem var(--fuente-titulos)
+}
+
+/* ===== HERRAMIENTAS ===== */
+.nube-herramientas {
+  position: relative;
+  height: 340px
+}
+
+.herramienta {
+  position: absolute;
+  padding: .55rem 1.8rem;
+  border: 1px solid #000;
+  border-radius: 30px;
+  font: 600 1.1rem var(--fuente-texto);
+  color: var(--color-texto);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  animation: flotar 5s ease-in-out infinite
+}
+
+.herramienta:hover {
+  box-shadow: 4px 4px 0 var(--color-texto)
+}
+
+.herramienta.siendo-arrastrada {
+  cursor: grabbing;
+  z-index: 20;
+  animation: none
+}
+
+.herramienta.herramienta-elegida {
+  outline: 3px solid var(--color-texto);
+  outline-offset: 3px
+}
+
+@keyframes flotar {
+  50% {
+    margin-top: -9px
+  }
+}
+
+.panel-herramienta {
+  background: #fff;
+  border: 1.5px solid #000;
+  border-radius: 18px;
+  padding: 1.4rem
+}
+
+.panel-herramienta h3 {
+  font: 800 1.7rem var(--fuente-titulos)
+}
+
+.barra-nivel {
+  height: 14px;
+  border: 1.5px solid #000;
+  border-radius: 10px;
+  background: var(--color-fondo-pagina);
+  overflow: hidden;
+  margin: .7rem 0 .3rem
+}
+
+#herramienta-nivel-relleno {
+  height: 100%;
+  width: 0;
+  background: var(--color-rosa);
+  transition: width .7s
+}
+
+/* ===== PROYECTOS ===== */
+.tarjeta-proyecto {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #fff;
+  border: 1.5px solid #000;
+  border-radius: 10px;
+  padding: 1rem;
+  cursor: pointer;
+  color: var(--color-texto);
+  transition: transform .2s, box-shadow .2s
+}
+
+.tarjeta-proyecto:hover {
+  transform: translateY(-6px) rotate(-1deg);
+  box-shadow: 8px 8px 0 var(--color-lila)
+}
+
+.tarjeta-proyecto .foto {
+  margin-bottom: .9rem
+}
+
+.tarjeta-proyecto h3 {
+  font: 800 1.3rem var(--fuente-titulos);
+  margin: 0
+}
+
+.tarjeta-proyecto small {
+  color: var(--color-morado);
+  font: 700 1.25rem var(--fuente-manuscrita)
+}
+
+.modal-content {
+  border: 2px solid #000;
+  border-radius: 18px;
+  background: var(--color-fondo-pagina)
+}
+
+#modal-titulo {
+  font: 800 1.8rem var(--fuente-titulos)
+}
+
+.etiqueta-tecnologia {
+  background: var(--color-amarillo);
+  border: 1px solid #000;
+  border-radius: 20px;
+  padding: .1rem .8rem;
+  font-size: .9rem
+}
+
+/* ===== CONTACTO (sobre) ===== */
+.sobre {
+  position: relative;
+  max-width: 760px;
+  height: 380px;
+  margin: 2rem auto 0;
+  cursor: pointer
+}
+
+.sobre-fondo {
+  position: absolute;
+  inset: 0;
+  background: var(--color-durazno);
+  border: 14px solid #000;
+  border-radius: 34px
+}
+
+.sobre-bolsillo,
+.sobre-solapa {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none
+}
+
+.sobre-bolsillo path,
+.sobre-solapa path {
+  fill: var(--color-durazno);
+  stroke: #000;
+  stroke-width: 14;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke
+}
+
+.sobre-bolsillo {
+  z-index: 3
+}
+
+.sobre-solapa {
+  z-index: 4;
+  transform-origin: 50% 0;
+  transition: transform .6s
+}
+
+.sobre.abierto .sobre-solapa,
+.sobre:hover .sobre-solapa {
+  transform: rotateX(180deg);
+  z-index: 0
+}
+
+.carta {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 12%;
+  height: 62%;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 14px;
+  text-align: center;
+  padding-top: 1rem;
+  z-index: 1;
+  transition: transform .6s .15s
+}
+
+.sobre.abierto .carta,
+.sobre:hover .carta {
+  transform: translateY(-80px)
+}
+
+.carta h2 {
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  color: var(--color-morado);
+  margin: 0
+}
+
+.sobre-contenido {
+  position: absolute;
+  left: 34px;
+  right: 34px;
+  bottom: 30px;
+  z-index: 6;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: .6rem
+}
+
+.enlaces-redes {
+  display: flex;
+  gap: .6rem;
+  flex-wrap: wrap
+}
+
+.boton-red {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 30px;
+  padding: .3rem .9rem;
+  font: 600 .95rem var(--fuente-texto);
+  color: var(--color-texto);
+  cursor: pointer;
+  transition: transform .2s
+}
+
+.boton-red:hover {
+  transform: translateY(-5px) rotate(-4deg)
+}
+
+#correo-visible {
+  width: 100%;
+  order: 3;
+  margin: 0;
+  font-size: 1.5rem
+}
+
+.boton-descargar-cv {
+  background: var(--color-lila);
+  border: 1.5px solid #000;
+  border-radius: 30px;
+  padding: .6rem 1.4rem;
+  font-weight: 600;
+  transition: transform .2s
+}
+
+.boton-descargar-cv:hover {
+  transform: scale(1.08) rotate(-3deg)
+}
+
+.estrella-decorativa {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+  -webkit-text-stroke: 1.5px #000;
+  animation: girar 14s linear infinite
+}
+
+.estrella-cafe {
+  top: 30%;
+  left: 3%;
+  font-size: 2.6rem;
+  color: #B98866
+}
+
+.estrella-menta {
+  top: 20%;
+  left: 30%;
+  font-size: 2rem;
+  color: var(--color-menta)
+}
+
+.estrella-amarilla {
+  top: 34%;
+  right: 3%;
+  font-size: 3.4rem;
+  color: var(--color-amarillo)
+}
+
+/* ===== EFECTOS DE JAVASCRIPT (confeti y destellos) ===== */
+.confeti {
+  position: fixed;
+  z-index: 3000;
+  pointer-events: none;
+  font-size: 1.5rem;
+  animation: volar-confeti 1s ease-out forwards
+}
+
+@keyframes volar-confeti {
+  to {
+    transform: translate(var(--destino-x), var(--destino-y)) rotate(var(--giro));
+    opacity: 0
+  }
+}
+
+.destello {
+  position: fixed;
+  z-index: 3000;
+  pointer-events: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: caer-destello .7s forwards
+}
+
+@keyframes caer-destello {
+  to {
+    transform: translateY(25px) scale(.2);
+    opacity: 0
+  }
+}
+
+/* ===== CELULAR ===== */
+@media(max-width:991px) {
+  .zona-ilustracion {
+    margin-top: 2rem
+  }
+}
+
+@media(max-width:767px) {
+  .seccion {
+    padding: 3.5rem 1rem 6rem
+  }
+
+  #barra-lateral {
+    top: auto;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: row;
+    padding: .4rem .7rem;
+    gap: .4rem
+  }
+
+  .logo-dev {
+    display: none
+  }
+
+  .enlace-menu {
+    width: 36px;
+    height: 36px
+  }
+
+  .nube-herramientas {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem
+  }
+
+  .herramienta {
+    position: static
+  }
+
+  .sobre {
+    height: 340px
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important
+  }
+}

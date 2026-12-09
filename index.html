@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leidy González · Desarrolladora Java</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Caveat:wght@700&family=Lora:wght@500;600&display=swap"
+    rel="stylesheet">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="estilos.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <div id="barra-progreso"></div>
+
+  <!-- ========== MENÚ LATERAL ========== -->
+  <nav id="barra-lateral">
+    <a href="#inicio" class="logo-dev">DEV</a>
+    <a href="#inicio" class="enlace-menu fondo-durazno" data-bs-toggle="tooltip" data-bs-placement="right"
+      title="Inicio"><svg viewBox="0 0 24 24">
+        <path d="M12 3l2.8 6 6.4.7-4.8 4.4 1.4 6.5L12 17l-5.800 3.600 1.400-6.500L2.800 9.700l6.400-.7z" />
+      </svg></a>
+    <a href="#sobre-mi" class="enlace-menu fondo-lila" data-bs-toggle="tooltip" data-bs-placement="right"
+      title="Sobre mí"><svg viewBox="0 0 24 24">
+        <circle cx="10" cy="8" r="4" />
+        <path d="M3 20c0-4 3-6 7-6s7 2 7 6zM15 7h6M16 11h5" />
+      </svg></a>
+    <a href="#herramientas" class="enlace-menu fondo-menta" data-bs-toggle="tooltip" data-bs-placement="right"
+      title="Herramientas"><svg viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="3" />
+        <path d="M10 10l-2.500 2 2.500 2M14 10l2.500 2-2.500 2" />
+      </svg></a>
+    <a href="#proyectos" class="enlace-menu fondo-durazno" data-bs-toggle="tooltip" data-bs-placement="right"
+      title="Proyectos"><svg viewBox="0 0 24 24">
+        <path d="M6 3h9l4 4v14H6zM9 11h7M9 15h5" />
+      </svg></a>
+    <a href="#contacto" class="enlace-menu fondo-amarillo" data-bs-toggle="tooltip" data-bs-placement="right"
+      title="Contacto"><svg viewBox="0 0 24 24">
+        <rect x="4" y="3" width="16" height="18" rx="3" />
+        <circle cx="12" cy="11" r="2.500" />
+        <path d="M8 16h8" />
+      </svg></a>
+    <a href="cv-leidy-gonzalez.pdf" download class="enlace-menu fondo-rosa" data-bs-toggle="tooltip"
+      data-bs-placement="right" title="Descargar CV"><svg viewBox="0 0 24 24">
+        <path d="M6 3h9l4 4v14H6zM12 11v6M9.500 14.500L12 17l2.500-2.500" />
+      </svg></a>
+  </nav>
+
+  <main>
+
+    <!-- ========== INICIO ========== -->
+    <section id="inicio" class="seccion seccion-inicio">
+      <div class="container-xl">
+        <div class="row align-items-center g-4">
+
+          <div class="col-lg-7 text-center">
+            <h1 class="titulo-grande">Hola, soy<br>Leidy. Soy<br>desarrolladora<br>
+              <button id="palabra-cambiante" class="texto-resaltado" type="button" title="Haz clic para cambiar">JAVA
+                :)</button>
+            </h1>
+            <p class="texto-manuscrito frase-inicio"><span id="frase-escribiendose"></span> ⚙️</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap mt-4">
+              <a href="#proyectos" class="boton-pastilla fondo-rosa">Ver proyectos</a>
+              <a href="#contacto" class="boton-pastilla fondo-blanco">Hablemos</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div id="zona-ilustracion" class="zona-ilustracion">
+              <svg id="mancha-lila" class="mancha-lila" viewBox="0 0 400 400">
+                <path
+                  d="M72 120C90 40 210 10 290 40c70 28 100 110 90 190-12 90-110 150-200 140C90 360 20 300 30 220c4-40 30-60 42-100z" />
+              </svg>
+              <figure class="polaroid-inicio polaroid-izquierda arrastrable" data-rotacion="-4">
+                <div class="foto fondo-rosado-suave">
+                  <img src="/Fotos/Leidy.png" alt="Foto Leidy" />
+                </div>
+                <figcaption class="texto-manuscrito">Leidy 2026 &lt;3</figcaption>
+              </figure>
+              <figure class="polaroid-inicio polaroid-derecha arrastrable" data-rotacion="6">
+                <div class="foto fondo-menta">
+                  <img src="/Fotos/Meta.jpg" alt="Foto Desarrollo Web" />
+                </div>
+                <figcaption class="texto-manuscrito">My world</figcaption>
+              </figure>
+              <svg id="estrella-inicio" class="estrella-inicio" viewBox="0 0 24 24">
+                <path d="M12 3l2.8 6 6.4.7-4.8 4.4 1.4 6.5L12 17l-5.800 3.600 1.400-6.500L2.800 9.700l6.400-.7z" />
+              </svg>
+              <p class="texto-manuscrito pista-arrastrar">¡arrastra las fotos!</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="cinta-rosa">
+        <div class="cinta-contenido">
+          <span>Atención al detalle</span><span>Autoexigencia</span><span>Creatividad</span><span>Código
+            limpio</span><span>Curiosidad</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section id="sobre-mi" class="seccion">
+      <div class="container-xl">
+        <p class="texto-manuscrito subtitulo-seccion color-morado">quién soy →</p>
+        <h2 class="titulo-grande">Esta soy yo.</h2>
+        <p class="texto-manuscrito subtitulo-seccion">Pasa el cursor sobre las fotos :) y haz clic para voltearlas</p>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-4">
+            <div class="tarjeta-perfil">
+              <div class="foto fondo-rosado-suave">
+                <img src="/Fotos/Leidy.png" alt="Foto Leidy" />
+              </div>
+              <h3 class="nombre-perfil">Leidy</h3>
+              <span id="edad-perfil" class="etiqueta-edad">23 años</span>
+            </div>
+          </div>
+          <div class="col-lg-9 col-md-8">
+            <div class="row g-4">
+
+              <!-- Cada polaroid: cara de enfrente  y cara de atrás -->
+              <div class="col-6 col-lg-4">
+                <div class="polaroid-sobre-mi" style="--inclinacion:-6deg">
+                  <button class="polaroid-giratoria" type="button">
+                    <span class="cara cara-frente">
+                      <span class="foto fondo-menta">
+                        <img src="/Fotos/Lugar.png" alt="Foto Biblioteca" />
+                      </span>
+                      <span class="nombre-polaroid">Mi lugar</span>
+                    </span>
+                    <span class="cara cara-reverso"><span><b>Mi lugar</b>Un espacio tranquilo donde puedo disfrutar del
+                        tiempo conmigo misma</span></span></button>
+                </div>
+              </div>
+              <div class="col-6 col-lg-4">
+                <div class="polaroid-sobre-mi" style="--inclinacion:3deg"><button class="polaroid-giratoria"
+                    type="button">
+                    <span class="cara cara-frente"><span class="foto fondo-menta">
+                        <img src="/Fotos/Hobby.webp" alt="Foto Crochet" />
+                      </span><span class="nombre-polaroid">Mi hobby</span></span>
+                    <span class="cara cara-reverso"><span><b>Mi hobby</b>Nada mejor que crear un objeto tangible con mis
+                        propias manos y a mi gusto</span></span></button></div>
+              </div>
+              <div class="col-6 col-lg-4">
+                <div class="polaroid-sobre-mi" style="--inclinacion:5deg"><button class="polaroid-giratoria"
+                    type="button">
+                    <span class="cara cara-frente"><span class="foto fondo-menta">
+                        <img src="/Fotos/Comida.webp" alt="Foto Crochet" />
+                      </span><span class="nombre-polaroid">Mi comida</span></span>
+                    <span class="cara cara-reverso"><span><b>Mi comida</b>El sushi es lo mejor de la
+                        vida.</span></span></button></div>
+              </div>
+              <div class="col-6 col-lg-4">
+                <div class="polaroid-sobre-mi" style="--inclinacion:-4deg"><button class="polaroid-giratoria"
+                    type="button">
+                    <span class="cara cara-frente"><span class="foto fondo-menta">
+                        <img src="/Fotos/Mascota.jpeg" alt="Foto Perrito Cooker spaniel" />
+                      </span><span class="nombre-polaroid">Mi mascota</span></span>
+                    <span class="cara cara-reverso"><span><b>Mi mascota</b>Él es Yako, una de mis mayores
+                        motivaciones.</span></span></button>
+                </div>
+              </div>
+              <div class="col-6 col-lg-4">
+                <div class="polaroid-sobre-mi" style="--inclinacion:1deg"><button class="polaroid-giratoria"
+                    type="button">
+                    <span class="cara cara-frente"><span class="foto fondo-menta">
+                        <img src="/Fotos/Musica.jpg" alt="Foto Perrito Cooker spaniel" />
+                      </span><span class="nombre-polaroid">Mi música</span></span>
+                    <span class="cara cara-reverso"><span><b>Mi música</b>¿Qué es la vida sin una buena
+                        canción?</span></span></button></div>
+              </div>
+              <div class="col-6 col-lg-4">
+                <div class="polaroid-sobre-mi" style="--inclinacion:7deg"><button class="polaroid-giratoria"
+                    type="button">
+                    <span class="cara cara-frente"><span class="foto fondo-menta">
+                        <img src="/Fotos/Meta.jpg" alt="Desarrollo web" />
+                      </span><span class="nombre-polaroid">Mi meta</span></span>
+                    <span class="cara cara-reverso"><span><b>Mi meta</b>Impactar a las personas de manera positiva con
+                        mis creaciones.</span></span></button></div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HERRAMIENTAS ========== -->
+    <section id="herramientas" class="seccion seccion-herramientas">
+      <div class="container-xl">
+        <p class="texto-manuscrito subtitulo-seccion">qué tecnologías sé →</p>
+        <h2 class="titulo-grande">Mi caja de <span class="texto-resaltado fondo-rosa">herramientas</span></h2>
+        <p class="texto-manuscrito subtitulo-seccion">Arrastra las píldoras o haz clic en una para ver más</p>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-8">
+            
+            <div class="nube-herramientas">
+              <button class="herramienta fondo-rosa" style="left:2%;top:8%" data-nombre="HTML"
+                data-descripcion="Estructura semántica y accesible para cada página." data-nivel="85">HTML</button>
+              <button class="herramienta fondo-amarillo" style="left:38%;top:2%" data-nombre="CSS"
+                data-descripcion="Layouts con Flexbox y Grid, animaciones y diseño responsive."
+                data-nivel="80">CSS</button>
+              <button class="herramienta fondo-durazno" style="left:70%;top:6%" data-nombre="Java"
+                data-descripcion="Mi lenguaje principal: POO, colecciones y buenas prácticas."
+                data-nivel="80">Java</button>
+              <button class="herramienta fondo-lila" style="left:22%;top:38%" data-nombre="JS"
+                data-descripcion="Interactividad en el navegador y consumo de APIs." data-nivel="60">JS</button>
+              <button class="herramienta fondo-rosa" style="left:55%;top:36%" data-nombre="Springboot"
+                data-descripcion="APIs REST, capas, inyección de dependencias y JPA."
+                data-nivel="70">Springboot</button>
+              <button class="herramienta fondo-amarillo" style="left:2%;top:68%" data-nombre="Figma"
+                data-descripcion="Diseño mis interfaces antes de programarlas." data-nivel="65">Figma</button>
+              <button class="herramienta fondo-durazno" style="left:38%;top:70%" data-nombre="SQL"
+                data-descripcion="Modelado de datos, consultas y joins." data-nivel="75">SQL</button>
+              <button class="herramienta fondo-lila" style="left:68%;top:66%" data-nombre="API's"
+                data-descripcion="Diseño y consumo de APIs REST con JSON." data-nivel="75">API's</button>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="panel-herramienta">
+              <h3 id="herramienta-nombre">Elige una herramienta</h3>
+              <p id="herramienta-descripcion">Toca cualquiera para ver cómo la uso.</p>
+              <div class="barra-nivel">
+                <div id="herramienta-nivel-relleno"></div>
+              </div>
+              <small id="herramienta-nivel-texto" class="texto-manuscrito"></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section id="proyectos" class="seccion">
+      <div class="container-xl">
+        <p class="texto-manuscrito subtitulo-seccion color-morado">Mis proyectos →</p>
+        <h2 class="titulo-grande">Webs que ya funcionan.</h2>
+        <div class="row g-4">
+
+          <div class="col-md-4"><button class="tarjeta-proyecto" data-titulo="Colombia a la Carta"
+              data-descripcion="Landing Page de recetas colombianas"
+              data-etiquetas="Java,Springboot,SQL" data-enlace-codigo="https://github.com/Cristiannet/colombia-a-la-carta.com" data-enlace-demo="https://cristiannet.github.io/colombia-a-la-carta.com/">
+              <span class="foto fondo-rosado-suave">
+                <img src="/Fotos/Proyecto1.png" alt="Desarrollo web" />
+              </span>
+              <h3>Colombia a la carta</h3>
+              <small>Java · Spring Boot</small>
+            </button></div>
+          <div class="col-md-4"><button class="tarjeta-proyecto" data-titulo="Roovent" data-emoji="🌐"
+              data-descripcion="Ecommerce de productos deportivos"
+              data-etiquetas="HTML,CSS,JS" data-enlace-codigo="https://github.com/MrD3kro/hackaton-grupo-10" data-enlace-demo="https://mrd3kro.github.io/hackaton-grupo-10/">
+              <span class="foto fondo-rosado-suave">
+                <img src="/Fotos/Proyecto2.png" alt="Desarrollo web" />
+              </span>
+              <h3>Roovent</h3><small>HTML · CSS · JS</small>
+            </button></div>
+          <div class="col-md-4"><button class="tarjeta-proyecto" data-titulo="Proyecto 3" data-emoji="🔌"
+              data-descripcion="Ecommerce de productos inspirados en minecraft"
+              data-etiquetas="Java,API's,Figma" data-enlace-codigo="#" data-enlace-demo="#">
+              <span class="foto fondo-rosado-suave">
+                <img src="/Fotos/Proyecto3.png" alt="Foto Proyecto 3" />
+              </span>
+              <h3>GiftCraft</h3><small>API REST</small>
+            </button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="seccion seccion-contacto">
+      <div class="container-xl">
+        <div id="sobre-contacto" class="sobre">
+          <div class="sobre-fondo"></div>
+          <div class="carta">
+            <h2 class="texto-manuscrito">CONTÁCTAME</h2>
+            <p>¿Tienes una idea? Cuéntamela y la volvemos web.</p>
+          </div>
+          <svg class="sobre-bolsillo" viewBox="0 0 760 380" preserveAspectRatio="none">
+            <path d="M8 372V80L380 258 752 80V372Z" />
+          </svg>
+          <svg class="sobre-solapa" viewBox="0 0 760 380" preserveAspectRatio="none">
+            <path d="M8 8H752L380 258Z" />
+          </svg>
+          <span class="estrella-decorativa estrella-cafe">★</span>
+          <span class="estrella-decorativa estrella-menta">★</span>
+          <span class="estrella-decorativa estrella-amarilla">★</span>
+          <div class="sobre-contenido">
+            <div class="enlaces-redes">
+              <a href="https://github.com/Gleidy725" target="_blank" class="boton-red">GitHub</a>
+              <button id="boton-copiar-correo" class="boton-red" type="button">Correo</button>
+              <a href="https://www.linkedin.com/in/leidygonzalezsoftwareengineering" target="_blank"
+                class="boton-red">LinkedIn</a>
+            </div>
+            <p id="correo-visible" class="texto-manuscrito">gleidy725@gmail.com</p>
+            <a id="boton-cv" href="CV-Leidy-Gonzalez.pdf" download class="boton-descargar-cv">Descargar CV</a>
+          </div>
+        </div>
+        <p class="texto-manuscrito subtitulo-seccion text-center mt-4">pasa el cursor (o toca) el sobre para abrirlo</p>
+      </div>
+      <div class="cinta-rosa">
+        <div class="cinta-contenido"><span>Leidy González</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Ventana emergente de proyecto (modal de Bootstrap) -->
+  <div class="modal fade" id="modal-proyecto" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h3 id="modal-titulo"></h3><button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-md-5">
+              <div class="foto fondo-rosado-suave foto-grande" id="modal-emoji"></div>
+            </div>
+            <div class="col-md-7">
+              <p id="modal-descripcion"></p>
+              <div id="modal-etiquetas" class="d-flex flex-wrap gap-2 mb-3"></div>
+              <a id="modal-enlace-codigo" href="#" target="_blank" class="boton-pastilla fondo-lila">Ver código</a>
+              <a id="modal-enlace-demo" href="#" target="_blank" class="boton-pastilla fondo-menta">Ver demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aviso pequeño -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="aviso" class="toast">
+      <div class="toast-body" id="aviso-mensaje"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="interactividad.js"></script>
+</body>
+
+</html>
